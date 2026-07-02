@@ -11,7 +11,9 @@ body {
   height: 100vh;
   background-color: #111B2A;
 }
-
+.nav h2 {
+  text-align: center;
+}
 .nav {
   color: white;
   background-color: #1B2635;
@@ -28,33 +30,56 @@ body {
 }
 
 .section {
-  position: relative;
   margin-top: 20px;
   display: flex;
   justify-content: space-between;
+  gap: 20px;
 }
 
 .left i {
   position: absolute;
-  color: black;
-  left: 380px;
-  top: 10px;
-  color: white;
+  left: 790px;
+  top: 390px;
+  margin-left: 20px;
 }
 
 .left input {
+  position: relative;
   height: 40px;
   border-radius: 0.5rem;
   border: none;
   width: 350px;
   background-color: #153056d2;
+  color: white;
 }
 
-.right{
+.left input:hover {
+ 
+}
+
+.right p{
   text-align: left;
 }
 
+.right i {
+  /* color: green; */
+}
 
+.btn button{
+  height: 40px;
+  width: 100%;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  margin-top: 40px;
+  background-color: rgb(80, 93, 237);
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn button:hover {
+  transform: scale(1.02);
+}
 /* 
 .nav {
 
