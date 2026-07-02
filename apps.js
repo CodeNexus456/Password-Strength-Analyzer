@@ -1,5 +1,4 @@
 
-
 const Password = document.getElementById("Password");
 const icon = document.querySelector(".fa-solid");
 
