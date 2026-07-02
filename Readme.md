@@ -38,8 +38,8 @@ Password-Strength-Analyzer/
 ├── script.js
 │
 ├── assets/
-│   ├── images/
-│   └── icons/
+│ 
+│ 
 │
 └── README.md
 ```
@@ -51,7 +51,7 @@ Password-Strength-Analyzer/
 ### Home Page
 
 ```md
-![Home Page](assets/home-page.png)
+![Home Page](assets/home-page.png);
 ```
 
 ### Password Analysis
