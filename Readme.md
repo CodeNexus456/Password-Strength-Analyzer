@@ -51,7 +51,7 @@ Password-Strength-Analyzer/
 ### Home Page
 
 ```md
-![Home Page](assets/images/home-page.png)
+![Home Page](assets/home-page.png)
 ```
 
 ### Password Analysis
@@ -137,14 +137,3 @@ https://github.com/your-username/password-strength-analyzer
 
 ---
 
-## ⭐ Support
-
-If you found this project helpful, please consider giving it a ⭐ on GitHub.
-
-Your support motivates me to build more awesome projects!
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
